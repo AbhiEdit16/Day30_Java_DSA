@@ -1,6 +1,6 @@
 # 30-Day Java DSA Practice
 
-Daily practice solving 4 Java DSA problems a day for placement preparation.
+Daily practice solving 4 Java DSA problems a day.
 
 ## Progress Log
 - **Day 1:** CountDigits, DigitSum, PalindromeNumber, ReverseNumber
