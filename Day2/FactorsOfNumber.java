@@ -12,6 +12,7 @@ public class FactorsOfNumber {
                 }
             }
         }
+
     }
 }
 //Complexity: O(n) time, O(1) space
