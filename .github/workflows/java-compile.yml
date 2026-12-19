@@ -26,7 +26,11 @@ jobs:
         shell: bash
         run: |
           mkdir -p out
-          mapfile -d '' files < <(find . -type f -name '*.java' -not -path './.git/*')
+
+          mapfile -d '' files < <(
+            find . -type f -name '*.java' \
+            -not -path './.git/*' -print0
+          )
 
           if [ ${#files[@]} -eq 0 ]; then
             echo "No Java files found."
@@ -34,4 +38,5 @@ jobs:
           fi
 
           javac -d out "${files[@]}"
+
           echo "All Java files compiled successfully!"
