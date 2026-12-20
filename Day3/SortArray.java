@@ -21,3 +21,9 @@ public class SortArray {
     }
 }
 // TC: O(n²) SC:O(1)
+//output :
+// 10
+//20
+//30
+//40
+//50
