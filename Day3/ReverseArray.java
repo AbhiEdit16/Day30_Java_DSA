@@ -4,13 +4,19 @@ public class ReverseArray {
     public static void main(String[] args) {
         int[] arr={10,20,40,30,50};
         int len=arr.length-1;
-        int[] revarr=new int[len+1];
+        int left = 0;
+        int right = len;
 
-        for(int i=len;i>=0;i--){
-            revarr[len-i]=arr[i];
+        while (left < right) {
+            int temp = arr[left];
+            arr[left] = arr[right];
+            arr[right] = temp;
+
+            left++;
+            right--;
         }
         for(int j=0; j<=len;j++){
-            System.out.println(revarr[j]);
+            System.out.println(arr[j]);
         }
     }
 }
