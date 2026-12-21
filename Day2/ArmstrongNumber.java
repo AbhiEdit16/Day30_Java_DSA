@@ -31,7 +31,7 @@ public class ArmstrongNumber {
             System.out.println("Number is not Armstrong");
         }
 
-
     }
 }
+
 //Complexity: O(d²)time, O(1) space, where d = number of digits.
